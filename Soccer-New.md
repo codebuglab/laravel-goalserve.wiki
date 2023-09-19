@@ -428,3 +428,179 @@ Array
 )
 
 ```
+
+# Injuries
+```php
+$goalServe = GoalServe::soccerNew()->injuries()->get(); // return array
+```
+- example of the returned array: 
+```php
+Array
+(
+    [?xml] => Array
+        (
+            [@version] => 1.0
+            [@encoding] => ISO-8859-1
+        )
+
+    [scores] => Array
+        (
+            [@sport] => soccer
+            [@updated] => 19.09.2023 13:32:28
+            [category] => Array
+                (
+                    [0] => Array
+                        (
+                            [@name] => England: Premier League
+                            [@gid] => 1204
+                            [@id] => 1204
+                            [matches] => Array
+                                (
+                                    [@date] => Sep 23
+                                    [@formatted_date] => 23.09.2023
+                                    [match] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [@status] => 14:00
+                                                    [@date] => Sep 23
+                                                    [@formatted_date] => 23.09.2023
+                                                    [@time] => 14:00
+                                                    [@static_id] => 3330510
+                                                    [@fix_id] => 3837789
+                                                    [@id] => 5003821
+                                                    [localteam] => Array
+                                                        (
+                                                            [@name] => Crystal Palace
+                                                            [@goals] => ?
+                                                            [@id] => 9127
+                                                            [sidelined] => Array
+                                                                (
+                                                                    [to_miss] => 
+                                                                    [questionable] => 
+                                                                )
+
+                                                        )
+
+                                                    [visitorteam] => Array
+                                                        (
+                                                            [@name] => Fulham
+                                                            [@goals] => ?
+                                                            [@id] => 9175
+                                                            [sidelined] => Array
+                                                                (
+                                                                    [to_miss] => 
+                                                                    [questionable] => 
+                                                                )
+
+                                                        )
+
+                                                )
+                                            ...
+                                        )
+
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [@name] => Germany: Bundesliga
+                            [@gid] => 1229
+                            [@id] => 1229
+                            [matches] => Array
+                                (
+                                    [@date] => Sep 22
+                                    [@formatted_date] => 22.09.2023
+                                    [match] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [@status] => 18:30
+                                                    [@date] => Sep 22
+                                                    [@formatted_date] => 22.09.2023
+                                                    [@time] => 18:30
+                                                    [@static_id] => 3345559
+                                                    [@fix_id] => 3852838
+                                                    [@id] => 5000679
+                                                    [localteam] => Array
+                                                        (
+                                                            [@name] => Stuttgart
+                                                            [@goals] => ?
+                                                            [@id] => 10646
+                                                            [sidelined] => Array
+                                                                (
+                                                                    [to_miss] => Array
+                                                                        (
+                                                                            [player] => Array
+                                                                                (
+                                                                                    [0] => Array
+                                                                                        (
+                                                                                            [@name] => T. Kastanaras
+                                                                                            [@status] => Muscle Injury
+                                                                                            [@id] => 612380
+                                                                                        )
+                                                                                    ....
+                                                                                )
+
+                                                                        )
+
+                                                                    [questionable] => 
+                                                                )
+
+                                                        )
+
+                                                    [visitorteam] => Array
+                                                        (
+                                                            [@name] => Darmstadt
+                                                            [@goals] => ?
+                                                            [@id] => 10329
+                                                            [sidelined] => Array
+                                                                (
+                                                                    [to_miss] => Array
+                                                                        (
+                                                                            [player] => Array
+                                                                                (
+                                                                                    [0] => Array
+                                                                                        (
+                                                                                            [@name] => A. Brunst
+                                                                                            [@status] => Shoulder Injury
+                                                                                            [@id] => 258646
+                                                                                        )
+                                                                                    ...
+                                                                                )
+
+                                                                        )
+
+                                                                    [questionable] => Array
+                                                                        (
+                                                                            [player] => Array
+                                                                                (
+                                                                                    [0] => Array
+                                                                                        (
+                                                                                            [@name] => M. Bader
+                                                                                            [@status] => Injury
+                                                                                            [@id] => 339111
+                                                                                        )
+                                                                                    ...
+                                                                                )
+
+                                                                        )
+
+                                                                )
+
+                                                        )
+
+                                                )
+                                            ...
+                                        )
+
+                                )
+
+                        )
+                )
+
+        )
+
+)
+```
