@@ -268,3 +268,163 @@ Array
 
 )
 ```
+
+# Previous Games 
+```php
+$days = 1; // number of days to get previous games
+
+$goalServe = GoalServe::soccerNew()->previousGames($days)->get(); // this means you will get yesterday games
+```
+- example of the returned array: 
+```php
+Array
+(
+    [?xml] => Array
+        (
+            [@version] => 1.0
+            [@encoding] => ISO-8859-1
+        )
+
+    [scores] => Array
+        (
+            [@sport] => soccer
+            [category] => Array
+                (
+                    [0] => Array
+                        (
+                            [@name] => Africa: Caf Champions League - Qualification
+                            [@gid] => 3709
+                            [@id] => 1513
+                            [@file_group] => africa
+                            [@iscup] => False
+                            [matches] => Array
+                                (
+                                    [@date] => Sep 18
+                                    [@formatted_date] => 18.09.2023
+                                    [match] => Array
+                                        (
+                                            [@status] => FT
+                                            [@date] => Sep 18
+                                            [@formatted_date] => 18.09.2023
+                                            [@time] => 14:30
+                                            [@commentary_available] => 
+                                            [@venue] => 
+                                            [@static_id] => 3421017
+                                            [@fix_id] => 3928297
+                                            [@id] => 5001681
+                                            [localteam] => Array
+                                                (
+                                                    [@name] => Al Ahly Benghazi
+                                                    [@goals] => 0
+                                                    [@id] => 12506
+                                                )
+
+                                            [visitorteam] => Array
+                                                (
+                                                    [@name] => ASEC Mimosas
+                                                    [@goals] => 0
+                                                    [@id] => 8227
+                                                )
+
+                                            [events] => 
+                                            [ht] => Array
+                                                (
+                                                    [@score] => [0-0]
+                                                )
+
+                                            [ft] => Array
+                                                (
+                                                    [@score] => [0-0]
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                    [1] => Array
+                        (
+                            [@name] => Albania: Superliga
+                            [@gid] => 1064
+                            [@id] => 1064
+                            [@file_group] => albania
+                            [@iscup] => False
+                            [matches] => Array
+                                (
+                                    [@date] => Sep 18
+                                    [@formatted_date] => 18.09.2023
+                                    [match] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [@status] => FT
+                                                    [@date] => Sep 18
+                                                    [@formatted_date] => 18.09.2023
+                                                    [@time] => 14:00
+                                                    [@commentary_available] => 
+                                                    [@venue] => 
+                                                    [@static_id] => 3413336
+                                                    [@fix_id] => 3920616
+                                                    [@id] => 4942943
+                                                    [localteam] => Array
+                                                        (
+                                                            [@name] => Kukesi
+                                                            [@goals] => 1
+                                                            [@id] => 5713
+                                                        )
+
+                                                    [visitorteam] => Array
+                                                        (
+                                                            [@name] => KF Tirana
+                                                            [@goals] => 2
+                                                            [@id] => 5731
+                                                        )
+
+                                                    [events] => Array
+                                                        (
+                                                            [event] => Array
+                                                                (
+                                                                    [0] => Array
+                                                                        (
+                                                                            [@type] => subst
+                                                                            [@minute] => 31
+                                                                            [@extra_min] => 
+                                                                            [@team] => localteam
+                                                                            [@player] => M. Beshiraj
+                                                                            [@result] => 
+                                                                            [@playerId] => 
+                                                                            [@assist] => E. Smajli
+                                                                            [@assistid] => 
+                                                                            [@eventid] => 49429431
+                                                                        )
+                                                                    ...
+                                                                )
+
+                                                        )
+
+                                                    [ht] => Array
+                                                        (
+                                                            [@score] => [0-0]
+                                                        )
+
+                                                    [ft] => Array
+                                                        (
+                                                            [@score] => [1-2]
+                                                        )
+
+                                                )
+                                            ...
+                                        )
+
+                                )
+
+                        )
+                    ...
+                )
+
+        )
+
+)
+
+```
