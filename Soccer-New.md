@@ -604,3 +604,49 @@ Array
 
 )
 ```
+
+# Inplay Mapping
+```php
+$goalServe = GoalServe::soccerNew()->inplayMapping()->get(); // return array
+```
+- example of the returned array: 
+```php
+Array
+(
+    [?xml] => Array
+        (
+            [@version] => 1.0
+            [@encoding] => UTF-8
+        )
+
+    [mappings] => Array
+        (
+            [@sport] => soccer
+            [match] => Array
+                (
+                    [0] => Array
+                        (
+                            [@pregame_match_id] => 5006682
+                            [@pregame_team1_id] => 8202
+                            [@pregame_team2_id] => 8187
+                            [@inplay_match_id] => 95036583
+                            [@inplay_team1_id] => AD Guanacasteca
+                            [@inplay_team2_id] => Alajuelense
+                            [team1_kit_color] => Array
+                                (
+                                    [@value] => #C40010,#008000,#D446BA,#00C1BA,#C40010,#0046A8,#008000,#0A0A0A,#0A0A0A,#0A0A0A,#0A0A0A
+                                )
+
+                            [team2_kit_color] => Array
+                                (
+                                    [@value] => #0A0A0A,#C40010,#0A0A0A,#C40010,#C40010,#0046A8,#0A0A0A,#0A0A0A,#0A0A0A,#0A0A0A,#0A0A0A
+                                )
+
+                        )
+                    ...
+                )
+
+        )
+
+)
+```
