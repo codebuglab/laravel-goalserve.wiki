@@ -1,4 +1,4 @@
-# Leagues
+# Mapping 
 ```php
 $goalServe = GoalServe::soccerFixtures()->mapping()->get(); // return array
 ```
