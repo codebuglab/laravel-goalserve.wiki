@@ -1,6 +1,6 @@
 # Soccer Stats
 
-### Leagues
+## Leagues
 ```php
 $goalServe = GoalServe::soccerStats()->leagues()->get(); // return array
 ```
@@ -35,7 +35,7 @@ Array
 )
 ```
 
-### Teams
+## Teams
 ```php
 $goalServe = GoalServe::soccerStats()->teams()->get(); // return array
 ```
@@ -68,7 +68,7 @@ Array
 )
 ```
 
-### Team Updated List
+## Team Updated List
 ```php
 $goalServe = GoalServe::soccerStats()->teamUpdatedList()->get(); // return array
 ```
@@ -93,10 +93,10 @@ Array
 
 )
 ```
-#### Filters
+### Filters
 - **Date filter:** `GoalServe::soccerStats()->teamUpdatedList()->date('15.03.2021')->url()` where date with `dd.mm.yyyy` format.
 
-### Team
+## Team
 ```php
 $goalServe = GoalServe::soccerStats()->team(9260)->get(); // return array
 ```
@@ -978,7 +978,7 @@ Array
 )
 ```
 
-### Players
+## Players
 ```php
 $goalServe = GoalServe::soccerStats()->players()->get(); // return array
 ```
@@ -1011,7 +1011,7 @@ Array
 )
 ```
 
-### Player Updated List
+## Player Updated List
 ```php
 $goalServe = GoalServe::soccerStats()->playerUpdatedList()->get(); // return array
 ```
@@ -1036,10 +1036,10 @@ Array
 
 )
 ```
-#### Filters
+### Filters
 - **Date filter:** `GoalServe::soccerStats()->playerUpdatedList()->date('15.03.2021')->url()` where date with `dd.mm.yyyy` format.
 
-### Player
+## Player
 ```php
 $goalServe = GoalServe::soccerStats()->player(138653)->get(); // return array
 ```
