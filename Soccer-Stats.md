@@ -92,7 +92,7 @@ Array
 )
 ```
 ## Filters
-- **Date filter:** `GoalServe::soccerStats()->teamUpdatedList()->date('15.03.2021')->url()` where date with `dd.mm.yyyy` format.
+- **Date filter:** `GoalServe::soccerStats()->teamUpdatedList()->date('15.03.2021')->get()` where date with `dd.mm.yyyy` format.
 
 # Team
 ```php
@@ -1035,7 +1035,7 @@ Array
 )
 ```
 ## Filters
-- **Date filter:** `GoalServe::soccerStats()->playerUpdatedList()->date('15.03.2021')->url()` where date with `dd.mm.yyyy` format.
+- **Date filter:** `GoalServe::soccerStats()->playerUpdatedList()->date('15.03.2021')->get()` where date with `dd.mm.yyyy` format.
 
 # Player
 ```php
