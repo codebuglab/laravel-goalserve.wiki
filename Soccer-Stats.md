@@ -96,7 +96,8 @@ Array
 
 # Team
 ```php
-$goalServe = GoalServe::soccerStats()->team(9260)->get(); // return array
+$teamId = 9260;
+$goalServe = GoalServe::soccerStats()->team($teamId)->get(); // return array
 ```
 - example of returned array: 
 ```php
@@ -1039,7 +1040,9 @@ Array
 
 # Player
 ```php
-$goalServe = GoalServe::soccerStats()->player(138653)->get(); // return array
+$playerId = 138653;
+
+$goalServe = GoalServe::soccerStats()->player($playerId)->get(); // return array
 ```
 - example of returned array: 
 ```php
