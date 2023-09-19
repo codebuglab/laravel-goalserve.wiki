@@ -102,3 +102,8 @@ Array
 
 )
 ```
+
+## Filters
+- **Category:** `GoalServe::soccerNew()->home()->cat(1204)->get();` where cat is category id and is integer.
+- **GID:** `GoalServe::soccerNew()->home()->gid(1204)->get();` where gid is integer. **GoalServe Api Documentation** explains the meaning of gid as *main stage id. used to map fixtures with live score and
+standings feeds. Unique for each different stage in a given league. NOT change in every season.*
