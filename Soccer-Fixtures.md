@@ -101,7 +101,9 @@ Array
 
 # League 
 ```php
-$goalServe = GoalServe::soccerFixtures()->league(1204)->get(); // return array
+$leagueId = 1204;
+
+$goalServe = GoalServe::soccerFixtures()->league($leagueId)->get(); // return array
 ```
 - example of the returned array: 
 ```php
@@ -310,3 +312,201 @@ Array
 
 ## Filters
 - **Date Start & Date End:** `GoalServe::soccerFixtures()->league(1204)->dateStart('10.03.2024')->dateEnd('16.05.2024')->get()` where date start and date end with `dd.mm.yyyy` format.
+
+# Match 
+```php
+$leagueId = 1204;
+
+$matchStaticId = 2618410;
+
+$goalServe = GoalServe::soccerFixtures()->match($leagueId, $matchStaticId)->get(); // return array
+```
+- example of the returned array: 
+```php
+Array
+(
+    [?xml] => Array
+        (
+            [@version] => 1.0
+            [@encoding] => utf-8
+        )
+
+    [results] => Array
+        (
+            [@country] => England
+            [tournament] => Array
+                (
+                    [@league] => Premier League
+                    [@season] => 2019/2020
+                    [@id] => 1204
+                    [match] => Array
+                        (
+                            [@date] => 09.08.2019
+                            [@time] => 19:00
+                            [@status] => FT
+                            [@venue] => Anfield (Liverpool)
+                            [@venue_id] => 87989
+                            [@venue_city] => Liverpool
+                            [@static_id] => 2618410
+                            [@id] => 3114014
+                            [localteam] => Array
+                                (
+                                    [@name] => Liverpool
+                                    [@score] => 4
+                                    [@ft_score] => 4
+                                    [@et_score] => 
+                                    [@pen_score] => 
+                                    [@id] => 9249
+                                )
+
+                            [visitorteam] => Array
+                                (
+                                    [@name] => Norwich City
+                                    [@score] => 1
+                                    [@ft_score] => 1
+                                    [@et_score] => 
+                                    [@pen_score] => 
+                                    [@id] => 9296
+                                )
+
+                            [halftime] => Array
+                                (
+                                    [@score] => 4 - 0
+                                )
+
+                            [goals] => Array
+                                (
+                                    [goal] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [@team] => localteam
+                                                    [@minute] => 7
+                                                    [@player] => G. Hanley              (OG)
+                                                    [@score] => 1 - 0
+                                                    [@playerid] => 130306
+                                                    [@assist] => 
+                                                    [@assistid] => 
+                                                )
+                                            ...
+                                        )
+
+                                )
+
+                            [lineups] => Array
+                                (
+                                    [localteam] => Array
+                                        (
+                                            [player] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [@number] => 1
+                                                            [@name] => Alisson
+                                                            [@booking] => 
+                                                            [@id] => 102643
+                                                        )
+                                                    ...
+                                                )
+
+                                        )
+
+                                    [visitorteam] => Array
+                                        (
+                                            [player] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [@number] => 1
+                                                            [@name] => T. Krul
+                                                            [@booking] => 
+                                                            [@id] => 5256
+                                                        )
+                                                    ...
+                                                )
+
+                                        )
+
+                                )
+
+                            [substitutions] => Array
+                                (
+                                    [localteam] => Array
+                                        (
+                                            [substitution] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [@player_in_number] => 13
+                                                            [@player_in_name] => Adrián
+                                                            [@player_in_booking] => 
+                                                            [@player_in_id] => 60036
+                                                            [@player_out_name] => Alisson
+                                                            [@player_out_id] => 102643
+                                                            [@minute] => 39
+                                                        )
+                                                    ...
+                                                )
+
+                                        )
+
+                                    [visitorteam] => Array
+                                        (
+                                            [substitution] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [@player_in_number] => 10
+                                                            [@player_in_name] => M. Leitner
+                                                            [@player_in_booking] => YC 60
+                                                            [@player_in_id] => 143436
+                                                            [@player_out_name] => M. Stiepermann
+                                                            [@player_out_id] => 79419
+                                                            [@minute] => 58
+                                                        )
+                                                    ...
+                                                )
+
+                                        )
+
+                                )
+
+                            [coaches] => Array
+                                (
+                                    [localteam] => Array
+                                        (
+                                            [coach] => Array
+                                                (
+                                                    [@name] => J. Klopp
+                                                    [@id] => 105865
+                                                )
+
+                                        )
+
+                                    [visitorteam] => Array
+                                        (
+                                            [coach] => Array
+                                                (
+                                                    [@name] => D. Farke
+                                                    [@id] => 303156
+                                                )
+
+                                        )
+
+                                )
+
+                            [referee] => Array
+                                (
+                                    [@name] => M. Oliver
+                                    [@id] => 60878
+                                )
+
+                        )
+
+                )
+
+        )
+
+)
+
+```
