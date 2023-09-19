@@ -38,3 +38,63 @@ Array
 
 )
 ```
+
+# Seasons 
+```php
+$goalServe = GoalServe::soccerFixtures()->seasons()->get(); // return array
+```
+- example of the returned array: 
+```php
+Array
+(
+    [?xml] => Array
+        (
+            [@version] => 1.0
+            [@encoding] => UTF-8
+        )
+
+    [seasons] => Array
+        (
+            [@sport] => soccer
+            [league] => Array
+                (
+                    [0] => Array
+                        (
+                            [@id] => 1001
+                            [@country] => Eurocups
+                            [@name] => UEFA European Championship
+                            [@iscup] => 
+                            [results] => Array
+                                (
+                                    [season] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [@name] => 1960
+                                                )
+                                            ...
+                                        )
+
+                                )
+
+                            [standings] => Array
+                                (
+                                    [season] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [@name] => 2020-2021
+                                                )
+                                            ...
+                                        )
+
+                                )
+
+                        )
+                    ...
+                )
+
+        )
+
+)
+```
