@@ -188,5 +188,83 @@ Array
         )
 
 )
+```
 
+# Next Games 
+```php
+$days = 1; // number of days to get next games
+
+$goalServe = GoalServe::soccerNew()->nextGames($days)->get(); // this means you will get tomorrow games
+```
+- example of the returned array: 
+```php
+Array
+(
+    [?xml] => Array
+        (
+            [@version] => 1.0
+            [@encoding] => ISO-8859-1
+        )
+
+    [scores] => Array
+        (
+            [@sport] => soccer
+            [category] => Array
+                (
+                    [0] => Array
+                        (
+                            [@name] => Argentina: Copa De La Liga Profesional
+                            [@gid] => 1081
+                            [@id] => 1081
+                            [@file_group] => argentina
+                            [@iscup] => True
+                            [matches] => Array
+                                (
+                                    [@date] => Sep 20
+                                    [@formatted_date] => 20.09.2023
+                                    [match] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [@status] => 00:00
+                                                    [@date] => Sep 20
+                                                    [@formatted_date] => 20.09.2023
+                                                    [@time] => 00:00
+                                                    [@venue] => 
+                                                    [@static_id] => 3265935
+                                                    [@fix_id] => 3773210
+                                                    [@id] => 5006804
+                                                    [localteam] => Array
+                                                        (
+                                                            [@name] => Huracan
+                                                            [@goals] => ?
+                                                            [@id] => 5998
+                                                        )
+
+                                                    [visitorteam] => Array
+                                                        (
+                                                            [@name] => Gimnasia L.P.
+                                                            [@goals] => ?
+                                                            [@id] => 5988
+                                                        )
+
+                                                    [events] => 
+                                                    [ht] => Array
+                                                        (
+                                                            [@score] => 
+                                                        )
+
+                                                )
+                                            ...
+                                        )
+
+                                )
+
+                        )
+                    ...
+                )
+
+        )
+
+)
 ```
