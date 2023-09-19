@@ -98,3 +98,212 @@ Array
 
 )
 ```
+
+# League 
+```php
+$goalServe = GoalServe::soccerFixtures()->league(1204)->get(); // return array
+```
+- example of the returned array: 
+```php
+Array
+(
+    [?xml] => Array
+        (
+            [@version] => 1.0
+            [@encoding] => utf-8
+        )
+
+    [results] => Array
+        (
+            [@country] => England
+            [tournament] => Array
+                (
+                    [@league] => Premier League
+                    [@season] => 2023/2024
+                    [@stage_id] => 12041081
+                    [@gid] => 1204
+                    [@is_current] => True
+                    [@id] => 1204
+                    [week] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [@number] => 1
+                                    [match] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [@date] => 11.08.2023
+                                                    [@time] => 19:00
+                                                    [@status] => FT
+                                                    [@venue] => Turf Moor (Burnley)
+                                                    [@venue_id] => 87985
+                                                    [@venue_city] => Burnley
+                                                    [@attendance] => 21572
+                                                    [@static_id] => 3330455
+                                                    [@id] => 3837734
+                                                    [localteam] => Array
+                                                        (
+                                                            [@name] => Burnley
+                                                            [@score] => 0
+                                                            [@ft_score] => 0
+                                                            [@et_score] => 
+                                                            [@pen_score] => 
+                                                            [@id] => 9072
+                                                        )
+
+                                                    [visitorteam] => Array
+                                                        (
+                                                            [@name] => Manchester City
+                                                            [@score] => 3
+                                                            [@ft_score] => 3
+                                                            [@et_score] => 
+                                                            [@pen_score] => 
+                                                            [@id] => 9259
+                                                        )
+
+                                                    [halftime] => Array
+                                                        (
+                                                            [@score] => 0 - 2
+                                                        )
+
+                                                    [goals] => Array
+                                                        (
+                                                            [goal] => Array
+                                                                (
+                                                                    [0] => Array
+                                                                        (
+                                                                            [@team] => visitorteam
+                                                                            [@minute] => 4
+                                                                            [@player] => E. Haaland
+                                                                            [@score] => 0 - 1
+                                                                            [@playerid] => 441484
+                                                                            [@assist] => Rodri
+                                                                            [@assistid] => 395959
+                                                                        )
+                                                                    ...
+                                                                )
+
+                                                        )
+
+                                                    [lineups] => Array
+                                                        (
+                                                            [localteam] => Array
+                                                                (
+                                                                    [player] => Array
+                                                                        (
+                                                                            [0] => Array
+                                                                                (
+                                                                                    [@number] => 1
+                                                                                    [@name] => J. Trafford
+                                                                                    [@booking] => 
+                                                                                    [@id] => 536619
+                                                                                )
+                                                                            ...
+                                                                        )
+
+                                                                )
+
+                                                            [visitorteam] => Array
+                                                                (
+                                                                    [player] => Array
+                                                                        (
+                                                                            [0] => Array
+                                                                                (
+                                                                                    [@number] => 31
+                                                                                    [@name] => Ederson
+                                                                                    [@booking] => 
+                                                                                    [@id] => 206804
+                                                                                )
+                                                                            ...
+                                                                        )
+
+                                                                )
+
+                                                        )
+
+                                                    [substitutions] => Array
+                                                        (
+                                                            [localteam] => Array
+                                                                (
+                                                                    [substitution] => Array
+                                                                        (
+                                                                            [0] => Array
+                                                                                (
+                                                                                    [@player_in_number] => 34
+                                                                                    [@player_in_name] => J. Bruun Larsen
+                                                                                    [@player_in_booking] => 
+                                                                                    [@player_in_id] => 379837
+                                                                                    [@player_out_name] => L. Koleosho
+                                                                                    [@player_out_id] => 620496
+                                                                                    [@minute] => 61
+                                                                                )
+                                                                            ...
+                                                                        )
+
+                                                                )
+
+                                                            [visitorteam] => Array
+                                                                (
+                                                                    [substitution] => Array
+                                                                        (
+                                                                            [0] => Array
+                                                                                (
+                                                                                    [@player_in_number] => 8
+                                                                                    [@player_in_name] => M. Kovačić
+                                                                                    [@player_in_booking] => 
+                                                                                    [@player_in_id] => 156567
+                                                                                    [@player_out_name] => K. De Bruyne
+                                                                                    [@player_out_id] => 78532
+                                                                                    [@minute] => 23
+                                                                                )
+                                                                            ...
+                                                                        )
+
+                                                                )
+
+                                                        )
+
+                                                    [coaches] => Array
+                                                        (
+                                                            [localteam] => Array
+                                                                (
+                                                                    [coach] => Array
+                                                                        (
+                                                                            [@name] => V. Kompany
+                                                                            [@id] => 1998
+                                                                        )
+
+                                                                )
+
+                                                            [visitorteam] => Array
+                                                                (
+                                                                    [coach] => Array
+                                                                        (
+                                                                            [@name] => Pep Guardiola
+                                                                            [@id] => 104652
+                                                                        )
+
+                                                                )
+
+                                                        )
+
+                                                    [referee] => Array
+                                                        (
+                                                            [@name] => C. Pawson
+                                                            [@id] => 60832
+                                                        )
+
+                                                )
+
+                                            ...
+                                )
+                            ...
+                        )
+
+                )
+
+        )
+
+)
+```
