@@ -307,3 +307,6 @@ Array
 
 )
 ```
+
+## Filters
+- **Date Start & Date End:** `GoalServe::soccerFixtures()->league(1204)->dateStart('10.03.2024')->dateEnd('16.05.2024')->get()` where date start and date end with `dd.mm.yyyy` format.
