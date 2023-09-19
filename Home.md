@@ -1,4 +1,4 @@
-# ⚡⚡⚡ Laravel GoalServe
+# Introduction
 
 Simple integration with [GoalServe](https://www.goalserve.com/) API for Laravel.
 
