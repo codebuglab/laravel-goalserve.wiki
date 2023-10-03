@@ -991,16 +991,16 @@ Array
             [@encoding] => utf-8
         )
 
-    [teams] => Array
+    [players] => Array
         (
             [@sport] => soccer
-            [team] => Array
+            [player] => Array
                 (
                     [0] => Array
                         (
-                            [@eng_name] => Abassin Alikhil
-                            [@name] => أباسين أليخيل
-                            [@id] => 185369
+                            [eng_name] => Abassin Alikhil
+                            [name] => أباسين أليخيل
+                            [id] => 185369
                         )
                     ...
                 )
